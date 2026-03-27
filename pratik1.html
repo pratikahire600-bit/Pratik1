@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pratik Tutorial - Online E-Learning Platform</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color:#ddd;
+            color: #333;
+        }
+        header {
+            background-color:#3d4142;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color:#202121;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background-image: url('https://www.teachhub.com/wp-content/uploads/2020/05/Classroom-Management-for-an-Effective-Learning-Environment-scaled.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        .hero p {
+            font-size: 1.5em;
+        }
+        section {
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .about, .facilities, .courses, .teachers {
+            margin-bottom: 40px;
+        }
+        .facilities {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .facility {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            width: 15%;
+            text-align: center;
+            margin: 10px;
+        }
+        .facility img {
+            width: 150px;
+            height: 150px;
+        }
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(199px, 2fr));
+            gap: 20px;
+        }
+        .course {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 10px;
+            text-align: center;
+        }
+        .course img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 7px;
+        }
+        .teachers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(199px, 2fr));
+            gap: 20px;
+        }
+        .teacher {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            text-align: center;
+        }
+        .teacher img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .login-container {
+            background-color: white;
+            border: 2px solid #007bff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+            padding: 40px;
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+        }
+        .login-container h2 {
+            margin-bottom: 20px;
+            color: #007bff;
+        }
+        .login-container form {
+            display: flex;
+            flex-direction: column;
+        }
+        .login-container input {
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+        .login-container button {
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+        .login-container button:hover {
+            background-color: #0056b3;
+        }
+        .login-container p {
+            margin-top: 20px;
+        }
+        .login-container a {
+            color: #007bff;
+            text-decoration: none;
+        }
+        .login-container a:hover {
+            text-decoration: underline;
+        }
+        .back-link {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+        
+      
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @media (max-width: 768px) {
+            .facilities {
+                flex-direction: column;
+                align-items: center;
+            }
+            .facility {
+                width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pratik Tutorial</h1>
+        <p>Your Gateway to Quality Online Learning</p>
+    </header>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    <div class="hero">
+        <div>
+            <h1>Learn Anytime, Anywhere</h1>
+            <p>Discover a world of knowledge with interactive courses designed for your success.</p>
+        </div>
+    </div>
+    <section id="about" class="about">
+        <h2>About Pratik Tutorial</h2>
+        <p>Pratik Tutorial is an online e-learning platform offering courses in subjects like math, science, and programming. Our instructors provide engaging lessons to help you learn.</p>
+    </section>
+    <section id="facilities" class="facilities">
+        <h2>Our Facilities</h2>
+        <div class="facility">
+            <img src="https://images.stockcake.com/public/d/2/7/d27785d6-7398-4544-a539-c6376c017d16_large/interactive-geography-lesson-stockcake.jpg" alt="Interactive Lessons">
+            <h3>Interactive Lessons</h3>
+            <p>Engage with videos and quizzes for fun learning.</p>
+        </div>
+        <div class="facility">
+            <img src="https://media.istockphoto.com/id/1363270862/vector/24-7-service-24-7-open-concept-with-arrow-icon-support-service-24-hours-a-day-and-7-days-a.jpg?s=612x612&w=0&k=20&c=yzSS66i7iXU1zdVUhsO6bdYKDXcUmGn6c05w-ok-Row=" alt="24/7 Access">
+            <h3>24/7 Access</h3>
+            <p>Learn anytime with access to all resources.</p>
+        </div>
+        <div class="facility">
+            <img src="https://thumbs.dreamstime.com/b/official-government-approved-emblem-seal-stamp-authentication-mark-recognition-close-up-shot-featuring-hexagonal-badge-413596567.jpg" alt="Certificates">
+            <h3>Certificates</h3>
+            <p>Get certificates after finishing courses.</p>
+        </div>
+        <div class="facility">
+            <img src="https://flint-international.com/wp-content/uploads/2022/08/How-to-Identify-an-Exceptional-Instructor_2-1024x683.jpg" alt="Expert Instructors">
+            <h3>Expert Instructors</h3>
+            <p>Learn from skilled teachers.</p>
+        </div>
+    </section>
+    <section id="teachers" class="teachers">
+        <h2>Our Teachers</h2>
+        <div class="teacher">
+            <h3>Dr.Vedant Gholap</h3>
+            <p>Math Teacher with 10 years of experience. Loves making math fun.</p>
+        </div>
+        <div class="teacher">
+            <h3>Prof.Krushna Gangurde</h3>
+            <p>Science Expert who teaches physics and chemistry simply.</p>
+        </div>
+        <div class="teacher">
+            <h3>Md.Mayur Game</h3>
+            <p>Programming Instructor skilled in Python and JavaScript.</p>
+        </div>
+        <div class="teacher">
+            <h3>Tr.Sarvesh Gaikwad</h3
+            <p>Business Teacher helping with management skills.</p>
+        </div>
+    </section>
+    <section id="courses" class="courses">
+        <h2>Popular Courses</h2>
+        <div class="course">
+            <img src="https://d3f1iyfxxz8i1e.cloudfront.net/courses/course_image/931085b2105c.jpg" alt="Mathematics 101">
+            <h3>Mathematics 101</h3>
+            <p>Learn basic math with easy tutorials.</p>
+        </div>
+        <div class="course">
+            <img src="https://www.cdcs.ed.ac.uk/files/inline-images/PythonBeginner_1.png" alt="Introduction to Programming">
+            <h3>Introduction to Programming</h3>
+            <p>Start coding with Python and JavaScript.</p>
+        </div>
+        <div class="course">
+            <img src="https://www.esa.int/var/esa/storage/images/esa_multimedia/videos/2019/05/science_exploration_answering_the_big_questions/19412178-2-eng-GB/Science_Exploration_Answering_the_big_questions_pillars.jpg" alt="Science Exploration">
+            <h3>S cience Exploration</h3>
+            <p>Explore physics, chemistry, and biology.</p>
+        </div>
+        <div class="course">
+            <img src="https://aaft.edu.in/_next/image?url=https%3A%2F%2Faaft.edu.in%2Fbackend%2Fstatic%2FcmsImages%2Fuploads%2F2023%2F03%2Fbusiness-management-help-review_141072_large.jpg&w=3840&q=70" alt="Business Management">
+            <h3>Business Management</h3>
+            <p>Learn leadership and finance basics.</p>
+        </div>
+    </section>
+    <center>
+       
+        <div class="login-container">
+            <h2>Candidate Login</h2>
+            <form action="#" method="post"> <!-- Replace # with actual login endpoint -->
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#">Sign up here</a></p>
+            <p><a href="#">Forgot Password?</a></p>
+        </div>
+    </center>
+    <footer id="contact">
+        <p>&copy; 2026 Pratik Tutorial. All rights reserved.</p>
+        <p>Contact us at: info@pratiktutorial.com | Phone: 91+ 920925xxxx </p>
+    </footer>
+</body>
+</html>
